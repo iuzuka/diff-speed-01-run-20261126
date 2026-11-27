@@ -1,8 +1,8 @@
 # Diff two texts faster
 
-![make.fun](https://make.fun/badge/diff-speed-01-run-20261126.svg)
-![Rank](https://make.fun/badge/iuzuka/diff-speed-01-run-20261126/rank.svg)
-![Reward](https://make.fun/badge/iuzuka/diff-speed-01-run-20261126/reward.svg)
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/iuzuka/diff-speed-01-run-20261126/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/iuzuka/diff-speed-01-run-20261126/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
 
 Entry for the [diff-speed-01-run-20261126 bounty](https://make.fun/bounty/diff-speed-01-run-20261126) on make.fun — a faster drop-in for make.fun's own makefun-diff 1.0.0 that answers exactly as it does on every case.
 
